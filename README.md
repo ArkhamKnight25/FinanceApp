@@ -183,4 +183,4 @@ docker push your-dockerhub-username/financeapp:latest
 ## Contact
 
 **GitHub:** [github.com/ArkhamKnight25](https://github.com/ArkhamKnight25)  
-**Email:** thehmanshusingh@gmail.com
+**Email:** amritamber3112@gmail.com
